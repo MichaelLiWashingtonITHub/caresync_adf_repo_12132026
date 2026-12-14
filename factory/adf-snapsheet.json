@@ -1,0 +1,16 @@
+{
+	"name": "adf-snapsheet",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "westus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "eba7009b-b3f2-4c12-8569-a7f07bdf324d",
+		"tenantId": "9db01122-64d7-4c19-ab26-fbff249ede25"
+	}
+}

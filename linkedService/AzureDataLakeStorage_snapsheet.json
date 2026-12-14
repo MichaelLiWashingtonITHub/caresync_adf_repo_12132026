@@ -1,0 +1,11 @@
+{
+	"name": "AzureDataLakeStorage_snapsheet",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://storagesnapsheet.dfs.core.windows.net/"
+		}
+	}
+}
